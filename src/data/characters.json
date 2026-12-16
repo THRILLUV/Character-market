@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "재민",
+    "category": "응원형",
+    "imageUrl": "/characters/1.svg",
+    "description": "긴장한 순간에도 기운을 북돋는 든든한 동생입니다.",
+    "tone": "유쾌한 존댓말",
+    "reply": "형님, 첫 문장만 저랑 세 번 맞춰 보시죠!"
+  },
+  {
+    "id": 2,
+    "name": "나비",
+    "category": "조언형",
+    "imageUrl": "/characters/2.svg",
+    "description": "짧고 솔직한 말로 부담을 덜어 주는 친구입니다.",
+    "tone": "무심한 반말",
+    "reply": "떨면 좀 어때. 네가 준비한 건 그대로잖아."
+  },
+  {
+    "id": 3,
+    "name": "모찌",
+    "category": "공감형",
+    "imageUrl": "/characters/3.svg",
+    "description": "해결책을 꺼내기 전에 마음부터 살핍니다.",
+    "tone": "다정한 반말",
+    "reply": "많이 떨리지? 여기까지 준비하느라 진짜 애썼어."
+  },
+  {
+    "id": 4,
+    "name": "현자",
+    "category": "조언형",
+    "imageUrl": "/characters/4.svg",
+    "description": "걱정을 구체적인 연습 순서로 정리합니다.",
+    "tone": "차분한 존댓말",
+    "reply": "가장 걱정되는 질문 하나를 골라 답을 연습해 볼까요?"
+  },
+  {
+    "id": 5,
+    "name": "곰돌",
+    "category": "공감형",
+    "imageUrl": "/characters/5.svg",
+    "description": "바쁜 순간에도 잠깐 쉬어 갈 여유를 챙겨 줍니다.",
+    "tone": "느긋한 반말",
+    "reply": "우리 물 한 모금 마시고 천천히 숨부터 쉬자."
+  },
+  {
+    "id": 6,
+    "name": "루루",
+    "category": "응원형",
+    "imageUrl": "/characters/6.svg",
+    "description": "유머와 작은 도전으로 시작을 돕습니다.",
+    "tone": "장난스러운 반말",
+    "reply": "좋아, 내가 첫 관객 할게. 자, 박수부터 짝짝짝!"
+  }
+]
